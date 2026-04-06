@@ -414,21 +414,6 @@ guidance_scale = 7.5         # Prompt adherence (1–20); also adjustable via si
 
 ---
 
-## 📚 Citation
-
-If you use EduLex in your research, please cite:
-
-```bibtex
-@article{yadav2024edulex,
-  title   = {EduLex: A Dyslexia-Aware Multimodal Learning Assistant using Generative AI and Cognitive Simplification},
-  author  = {Yadav, Aakash and Kukreti, Akash and Singh, Bhawani and Kumar, Sandeep and Gupta, Shivansh and Ahuja, Neelu Jyoti},
-  school  = {University of Petroleum and Energy Studies, Dehradun},
-  year    = {2024}
-}
-```
-
----
-
 ## 📄 References
 
 1. Roitsch & Watson, "An overview of dyslexia," *Science Journal of Education*, 2019

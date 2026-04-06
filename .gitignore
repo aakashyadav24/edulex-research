@@ -1,0 +1,34 @@
+# Training results & model weights
+bert_results/
+Bert_training/
+__pycache__/
+*.pkl
+*.pt
+*.pth
+*.bin
+*.h5
+*.ckpt
+*.safetensors
+
+# Dataset (usually large)
+Dataset/
+
+# Virtual environment
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Any large output files
+*.zip
+*.tar.gz
+*.csv        
